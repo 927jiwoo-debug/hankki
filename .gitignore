@@ -1,0 +1,15 @@
+.env
+.env
+node_modules/
+*.bak
+*.log
+.DS_Store
+.env.*
+*.bak*
+*.done
+*.tgz
+patch-admin-*.js
+patch-gr.js
+patch-rec.js
+swap.js
+!.env.example
